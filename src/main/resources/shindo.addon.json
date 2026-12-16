@@ -1,0 +1,9 @@
+{
+  "id": "example",
+  "name": "Example Addon",
+  "version": "${version}",
+  "description": "Starting point for a Shindo Client addon",
+  "authors": ["you"],
+  "main": "com.example.addon.ExampleAddon",
+  "api": 1
+}
