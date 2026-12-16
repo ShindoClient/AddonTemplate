@@ -1,4 +1,4 @@
-# Shindo Addon Template
+# ShindoClient Addon Template
 
 ## Requirements
 
