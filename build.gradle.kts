@@ -8,14 +8,13 @@ plugins {
 version = providers.gradleProperty("addonVersion").get()
 
 repositories {
-    mavenLocal()
     mavenCentral()
     maven("https://jitpack.io")
 }
 
 dependencies {
     // compileOnly: the client provides both at runtime
-    compileOnly("com.shindoclient:AddonAPI:v0.1.0")
+    compileOnly("com.shindoclient:AddonAPI:v1.1")
     compileOnly(kotlin("stdlib"))
 }
 

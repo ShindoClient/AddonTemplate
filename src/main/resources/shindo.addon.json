@@ -4,6 +4,8 @@
   "version": "${version}",
   "description": "Starting point for a Shindo Client addon",
   "authors": ["you"],
+  "icon": "example.png",
+  "github": "https://github.com/your-name",
   "main": "com.example.addon.ExampleAddon",
   "api": 1
 }
